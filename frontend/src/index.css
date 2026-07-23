@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-slate-100 text-slate-800 font-sans;
+    /* Never allow a stray element to push horizontal scroll on small screens */
+    overflow-x: hidden;
+  }
+  /* Smooth hover for any interactive element that doesn't set its own transition */
+  button,
+  a,
+  select,
+  [role="button"] {
+    @apply transition-colors duration-200 ease-out;
+  }
+  /* Respect users who prefer reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Section label like "1. ORIGIN & CUSTOMER DETAILS" */
+  .section-title {
+    @apply flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-slate-500;
+  }
+  .field-label {
+    @apply mb-1.5 block text-[13px] font-medium text-slate-700;
+  }
+  .field-input {
+    @apply w-full rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-sm text-slate-800
+      placeholder:text-slate-400 shadow-sm transition-all duration-200 ease-out
+      hover:border-slate-300
+      focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20
+      disabled:bg-slate-50 disabled:text-slate-400;
+  }
+  .field-filled {
+    @apply border-brand-200 bg-brand-50/40;
+  }
+  /* A field the copilot just extracted or corrected */
+  .field-changed {
+    @apply border-brand-400 bg-brand-50 ring-2 ring-brand-500/25 animate-fade-in;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold
+      transition-all duration-200 ease-out active:scale-[0.98]
+      focus:outline-none focus:ring-2 focus:ring-offset-1 disabled:cursor-not-allowed disabled:opacity-60
+      disabled:active:scale-100;
+  }
+  .btn-primary {
+    @apply btn bg-brand-600 text-white shadow-sm hover:bg-brand-700 focus:ring-brand-500/40;
+  }
+  .btn-ghost {
+    @apply btn bg-white text-slate-600 ring-1 ring-inset ring-slate-200 hover:bg-slate-50 focus:ring-slate-300;
+  }
+  .card {
+    @apply rounded-2xl border border-slate-200 bg-white shadow-card;
+  }
+}
+
+/* Thin custom scrollbars for panels */
+.scroll-slim::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scroll-slim::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-slate-300;
+}
+.scroll-slim::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400;
+}

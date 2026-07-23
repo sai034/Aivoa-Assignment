@@ -1,0 +1,21 @@
+ZENITH LIFE SCIENCES — CUSTOMER COMPLAINT REPORT
+Complaint Reference: CC-2026-00154
+
+Complainant: ABC Formulations Ltd.
+Source: Email (incoming quality inspection)
+
+Product: Metformin Hydrochloride API
+Grade: IP/BP
+Batch / Lot: MFH260712A
+Manufacturing date: 25 June 2026
+Affected quantity: 25 kg (1 HDPE Drum)
+
+Description of issue:
+ABC Formulations Ltd. reported multiple dark foreign particles observed inside
+one sealed HDPE drum of Metformin Hydrochloride API during incoming quality
+inspection. The drum had no visible external damage and the tamper-evident seal
+was intact. Material has been quarantined pending investigation.
+
+Requested action: Laboratory investigation of the foreign matter and review of
+manufacturing / packaging controls. Assess whether adjacent drums from the same
+batch are impacted.

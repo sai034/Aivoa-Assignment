@@ -1,0 +1,5 @@
+# Root ignore (see backend/.gitignore and frontend/.gitignore for specifics)
+.DS_Store
+*.log
+.env
+.env.local
